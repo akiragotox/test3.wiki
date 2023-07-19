@@ -4,6 +4,7 @@ Welcome to the test3 wiki!
 * git add index.html
 * git commint -m "何かコメント"
 * git log
+* git reset --hard <commit_ID>
 * git remote add origin https://github.com/akiragotox/test3.git
 * git push origin master
 
