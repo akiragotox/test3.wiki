@@ -9,6 +9,6 @@ Welcome to the test3 wiki!
 
 ----
 
-* [https://www.sejuku.net/blog/73468 GitHubの使い方を画像つきで徹底解説・初心者でもすぐ使える！ | 侍エンジニアブログ]
-* [https://tech-blog.rakus.co.jp/entry/20200529/git 【超入門】初心者のためのGitとGitHubの使い方 - RAKUS Developers Blog | ラクス エンジニアブログ]
+* GitHubの使い方を画像つきで徹底解説・初心者でもすぐ使える！ | 侍エンジニアブログ<br />https://www.sejuku.net/blog/73468
+* 【超入門】初心者のためのGitとGitHubの使い方 - RAKUS Developers Blog | ラクス エンジニアブログ<br />https://tech-blog.rakus.co.jp/entry/20200529/git
 
